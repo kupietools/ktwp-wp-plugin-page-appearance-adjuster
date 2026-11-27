@@ -152,7 +152,7 @@ overflow-y: auto;
 	justify-content: center;
 	cursor: pointer;
 	box-shadow: black 0px 0px 8px, white 0px 0px 30px !important;
-	width: /* 36px */ 4vw; min-width: 16px; max-width: 36px;
+	width: /* 36px */ 4vw; min-width: 18px; max-width: 36px;
 	height: 30px;
 	background: rgb(255, 255, 255);
 	border-radius: 0px 6px 6px 0px;
